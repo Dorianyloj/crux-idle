@@ -1,5 +1,7 @@
 # Plan de jeu — projet de salle d’escalade idle
 
+> **Direction validée :** jeu idle de construction en 2D isométrique, avec placement libre sur une grille et rendu semi-réaliste épuré.
+
 ## 1. Concept général
 
 **Nom de travail recommandé : CRUX Idle**  
