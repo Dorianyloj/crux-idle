@@ -45,7 +45,23 @@ Les premières missions servent de tutoriel naturel : accueillir 10 visiteurs, p
 
 ### Vue recommandée
 
-Une vue 2D légèrement inclinée ou vue du dessus, sur une grille lisible. Pour le premier prototype, la vue du dessus est recommandée : elle rend le placement plus clair, fonctionne mieux sur mobile et coûte moins cher à produire qu’une vraie 3D.
+La direction retenue est une **vue 2D isométrique dans l’esprit de Forge of Empires**. La caméra reste en diagonale au-dessus de la salle, la grille utilise des cases en losange et les objets sont dessinés avec une fausse profondeur. Le rendu conserve donc le charme d’un jeu de construction tout en restant beaucoup plus léger qu’une vraie 3D.
+
+La salle est présentée comme un bâtiment ouvert : le toit est invisible et les murs situés devant la caméra deviennent transparents lorsque le joueur sélectionne ou déplace un élément derrière eux.
+
+### Navigation et lisibilité isométrique
+
+- déplacement de la caméra par glisser-déposer ;
+- zoom progressif avec la molette ou deux doigts ;
+- surbrillance des cases disponibles pendant la construction ;
+- empreinte verte si le placement est valide, rouge s’il est bloqué ;
+- transparence automatique des murs et grands objets qui cachent la sélection ;
+- affichage temporaire des allées et chemins empruntés par les visiteurs ;
+- mode construction qui réduit les détails inutiles et affiche clairement la grille ;
+- rotations limitées aux équipements pour lesquels elles changent réellement le placement ;
+- ombres simples et cohérentes, sans éclairage 3D complexe.
+
+Les pièces peuvent avoir différentes hauteurs de plafond. Les grands murs d’escalade dépassent visuellement au-dessus des services bas, ce qui permet de reconnaître immédiatement les différentes zones de la salle.
 
 ### Types de zones
 
@@ -304,13 +320,14 @@ Style minimaliste et chaleureux :
 ## 16. Choix à valider avant la construction
 
 1. **Nom** : CRUX Idle, Bloc & Co, La Fabrique, Vertical ou autre.
-2. **Vue** : dessus 2D recommandée, isométrique plus esthétique, ou coupe latérale façon bâtiment.
-3. **Ton** : gestion réaliste recommandée, plus détendue/cartoon, ou plus industrielle.
-4. **Rythme** : idle souple recommandé, très lent, ou plus actif.
-5. **Support initial** : ordinateur et mobile responsive, ou mobile-first.
+2. **Vue validée** : 2D isométrique façon Forge of Empires.
+3. **Niveau de détail visuel** : très minimaliste, semi-détaillé recommandé, ou plus cartoon.
+4. **Ton** : gestion réaliste recommandée, plus détendue/cartoon, ou plus industrielle.
+5. **Rythme** : idle souple recommandé, très lent, ou plus actif.
+6. **Support initial** : ordinateur et mobile responsive, ou mobile-first.
 
 ## 17. Recommandation de départ
 
-Pour garder le projet réalisable et déjà amusant, le meilleur noyau est : **vue du dessus 2D + grille + placement libre + visiteurs visibles + synergies de voisinage + revenus hors ligne + extensions contiguës**.
+Pour garder le projet réalisable et déjà amusant, le meilleur noyau est : **vue 2D isométrique + grille en losange + placement libre + visiteurs visibles + synergies de voisinage + revenus hors ligne + extensions contiguës**.
 
 Le premier prototype doit faire ressentir trois plaisirs en moins de dix minutes : transformer un local vide, voir les premiers grimpeurs utiliser la salle et économiser pour casser le mur vers la pièce suivante.
