@@ -13,9 +13,36 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://crux-idle-climbing.dev2525891.chatgpt.site'),
   title: 'CRUX — Gère ta salle d’escalade',
   description:
     'Construis, aménage et développe ta propre salle d’escalade dans un jeu de gestion idle en vue isométrique.',
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    title: 'CRUX — Gère ta salle d’escalade',
+    description:
+      'Construis, aménage et développe ta propre salle d’escalade dans un jeu de gestion idle en vue isométrique.',
+    url: '/',
+    siteName: 'CRUX',
+    locale: 'fr_FR',
+    type: 'website',
+    images: [
+      {
+        url: '/og.png',
+        width: 1200,
+        height: 630,
+        alt: 'CRUX — Construis ta salle. Fais grimper ta réputation.',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'CRUX — Gère ta salle d’escalade',
+    description: 'Construis ta salle. Fais grimper ta réputation.',
+    images: ['/og.png'],
+  },
 };
 
 export default function RootLayout({
